@@ -1,0 +1,14 @@
+D:\Study\test\ConversionApp\ConversionApp\bin\Debug\net9.0\ConversionApp.exe
+D:\Study\test\ConversionApp\ConversionApp\bin\Debug\net9.0\ConversionApp.deps.json
+D:\Study\test\ConversionApp\ConversionApp\bin\Debug\net9.0\ConversionApp.runtimeconfig.json
+D:\Study\test\ConversionApp\ConversionApp\bin\Debug\net9.0\ConversionApp.dll
+D:\Study\test\ConversionApp\ConversionApp\bin\Debug\net9.0\ConversionApp.pdb
+D:\Study\test\ConversionApp\ConversionApp\obj\Debug\net9.0\ConversionApp.GeneratedMSBuildEditorConfig.editorconfig
+D:\Study\test\ConversionApp\ConversionApp\obj\Debug\net9.0\ConversionApp.AssemblyInfoInputs.cache
+D:\Study\test\ConversionApp\ConversionApp\obj\Debug\net9.0\ConversionApp.AssemblyInfo.cs
+D:\Study\test\ConversionApp\ConversionApp\obj\Debug\net9.0\ConversionApp.csproj.CoreCompileInputs.cache
+D:\Study\test\ConversionApp\ConversionApp\obj\Debug\net9.0\ConversionApp.dll
+D:\Study\test\ConversionApp\ConversionApp\obj\Debug\net9.0\refint\ConversionApp.dll
+D:\Study\test\ConversionApp\ConversionApp\obj\Debug\net9.0\ConversionApp.pdb
+D:\Study\test\ConversionApp\ConversionApp\obj\Debug\net9.0\ConversionApp.genruntimeconfig.cache
+D:\Study\test\ConversionApp\ConversionApp\obj\Debug\net9.0\ref\ConversionApp.dll
